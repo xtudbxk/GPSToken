@@ -202,14 +202,17 @@ python3 train.py --project [name_of_project] --config configs/gpstoken_l256.yaml
 ## CITATION
 
 ```
-@misc{zhang2025gpstokengaussianparameterizedspatiallyadaptive,
-      title={GPSToken: Gaussian Parameterized Spatially-adaptive Tokenization for Image Representation and Generation}, 
-      author={Zhengqiang Zhang and Rongyuan Wu and Lingchen Sun and Lei Zhang},
-      year={2025},
-      eprint={2509.01109},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2509.01109}, 
+@inproceedings{NEURIPS2025_10831838,
+ author = {ZHANG, Zhengqiang and Wu, Rongyuan and Sun, Lingchen and Zhang, Lei},
+ booktitle = {Advances in Neural Information Processing Systems},
+ doi = {10.52202/085713-0375},
+ editor = {D. Belgrave and C. Zhang and H. Lin and R. Pascanu and P. Koniusz and M. Ghassemi and N. Chen},
+ pages = {11218--11249},
+ publisher = {Curran Associates, Inc.},
+ title = {GPSToken: Gaussian Parameterized Spatially-adaptive Tokenization for Image Representation and Generation},
+ url = {https://proceedings.neurips.cc/paper_files/paper/2025/file/10831838f1cdd8fcba90188e88e7a121-Paper-Conference.pdf},
+ volume = {38, Main Conference},
+ year = {2025}
 }
 ```
 
